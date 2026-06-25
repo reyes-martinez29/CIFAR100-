@@ -1,0 +1,9 @@
+/.venv
+/.vscode
+/data
+/__pycache__
+
+
+# Ignorar checkpoints y modelos de PyTorch
+checkpoints/
+*.pth
